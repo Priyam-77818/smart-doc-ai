@@ -146,6 +146,8 @@ elif page == "Analytics":
     # Import and run analytics.py code here
     import pages.analytics
 
+import utils.transport
+import utils.session
 # --- Footer ---
 st.markdown("""
     <footer>
